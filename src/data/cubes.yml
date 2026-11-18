@@ -5,7 +5,7 @@
     This cube plays similar to a masters set with combat focused gameplay and
     many small, overlapping themes.
   link: https://cubecobra.com/cube/overview/regular
-  imageURL: https://assets.cubecobra.com/cardimages/ad8b8518-c09e-4cb7-95b2-08e4e370d89c/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/ad8b8518-c09e-4cb7-95b2-08e4e370d89c/art_crop.webp?v=1783942468
   imagePosition: 15%
   color: '#5391A4'
 
@@ -15,7 +15,7 @@
   description:
     All spells and activated abilities cost {2} less to cast. Go nuts.
   link: https://cubecobra.com/cube/overview/turbo
-  imageURL: https://assets.cubecobra.com/cardimages/fb988572-1e1d-4b1d-8dc7-78bda966554e/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/fb988572-1e1d-4b1d-8dc7-78bda966554e/art_crop.webp?v=1783945204
   color: '#0B2B3D'
 
 - name: Irregular Cube
@@ -24,7 +24,7 @@
   description:
     Low powered cube with time-spiral like themes and a module of ‘rare’ cards.
   link: https://cubecobra.com/cube/overview/irregular-cube
-  imageURL: https://assets.cubecobra.com/cardimages/c35aa7a8-5579-46b7-83ef-f5ecc2b31847/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/c35aa7a8-5579-46b7-83ef-f5ecc2b31847/art_crop.webp?v=1783946355
   color: '#7D9667'
 
 - name: Anti-war
@@ -34,7 +34,7 @@
     A brutal color skewed environment full of damaging removal and resource
     exploiting mechanics.
   link: https://cubecobra.com/cube/about/anti-war?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/11dca9ba-b27f-4af8-9962-3794e743886f/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/11dca9ba-b27f-4af8-9962-3794e743886f/art_crop.webp?v=1783946130
   imagePosition: 90%
   color: '#B01C2E'
 
@@ -44,7 +44,7 @@
   description:
     High powered fair cube, pushing aggro, midrange, and control strategies.
   link: https://cubecobra.com/cube/overview/andymangold
-  imageURL: https://assets.cubecobra.com/cardimages/ba69864e-aee2-4b9f-821c-8b4a1c05c2ac/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/ba69864e-aee2-4b9f-821c-8b4a1c05c2ac/art_crop.webp?v=1783944456
   color: '#906946'
 
 - name: Degenerate Micro Cube
@@ -53,7 +53,7 @@
   description:
     15 card decks, no loss to mill, feature Magic’s most broken archetypes.
   link: https://cubecobra.com/cube/overview/degenerate-micro-cube
-  imageURL: https://assets.cubecobra.com/cardimages/726ce95b-bc4d-4c34-a8e1-b4c6c28accc9/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/726ce95b-bc4d-4c34-a8e1-b4c6c28accc9/art_crop.webp?v=1783943262
   imagePosition: 65%
   color: '#AF4977'
   defunct: true
@@ -66,7 +66,7 @@
     power band environment that pursues the archetypes and play patterns of
     pre-modern.
   link: https://cubecobra.com/cube/overview/neoclassical
-  imageURL: https://assets.cubecobra.com/cardimages/52bf69ca-b974-4620-8483-b0ba33db26a5/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/52bf69ca-b974-4620-8483-b0ba33db26a5/art_crop.webp?v=1783947356
   color: '#DE965C'
 
 - name: 100 Ornithopters
@@ -74,7 +74,7 @@
   category: cube
   description: What if the only creatures were Ornithopters?
   link: https://cubecobra.com/cube/overview/100-ornithopters
-  imageURL: https://assets.cubecobra.com/cardimages/8d784214-dc69-42d4-b897-995ca5751e13/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/8d784214-dc69-42d4-b897-995ca5751e13/art_crop.webp?v=1783942981
   imagePosition: left
   color: '#FEBF00'
 
@@ -86,7 +86,7 @@
     are driven primarily by sophistication of design, resulting in a broad power
     level band and emergent archetypes and synergies.
   link: https://cubecobra.com/cube/overview/sacred-geometry
-  imageURL: https://assets.cubecobra.com/cardimages/1a2e41e3-919c-4bd3-9eea-adc0291f5f8a/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/1a2e41e3-919c-4bd3-9eea-adc0291f5f8a/art_crop.webp?v=1783943067
   color: '#97CDCF'
 
 - name: Take Five
@@ -97,7 +97,7 @@
     you draft. No basic lands available during deckbuilding. Make five cuts then
     shuffle up and play
   link: https://cubecobra.com/cube/about/take-five?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/b40a7f65-10fe-4ce5-ad1c-be53a635d7a9/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/b40a7f65-10fe-4ce5-ad1c-be53a635d7a9/art_crop.webp?v=1783946311
   imagePosition: left
   color: '#BC6C90'
 
@@ -108,7 +108,7 @@
     Only multicolored spells. Players begin the game with a Pillar of the Paruns
     in play.
   link: https://cubecobra.com/cube/overview/allgoldcube
-  imageURL: https://assets.cubecobra.com/cardimages/236dcb39-b81e-4ae2-b153-01be0577ed93/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/236dcb39-b81e-4ae2-b153-01be0577ed93/art_crop.webp?v=1783943377
   color: '#944B15'
 
 - name: Breya Cube
@@ -116,7 +116,7 @@
   category: rare-cube
   description: Artifact and enchantment focused with no green cards.
   link: https://cubecobra.com/cube/overview/breyacube
-  imageURL: https://assets.cubecobra.com/cardimages/dec79304-65fb-4064-ba39-85d04fd91574/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/dec79304-65fb-4064-ba39-85d04fd91574/art_crop.webp?v=1783937016
   color: '#AB63AF'
 
 - name: Forgiveness Cube
@@ -126,7 +126,7 @@
     explore the intersection of its "pillars".
   category: rare-cube
   link: https://cubecobra.com/cube/overview/forgiveness
-  imageURL: https://assets.cubecobra.com/cardimages/f406d477-720b-498c-9f45-1b687e555bcd/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/f406d477-720b-498c-9f45-1b687e555bcd/art_crop.webp?v=1783928309
   imagePosition: 60%
   color: '#447848'
 
@@ -135,7 +135,7 @@
   category: rare-cube
   description: Everyone’s playing storm.
   link: https://cubecobra.com/cube/overview/2pmbe
-  imageURL: https://assets.cubecobra.com/cardimages/a654b30c-4af3-48af-b436-d177b53e9c71/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/a654b30c-4af3-48af-b436-d177b53e9c71/art_crop.webp?v=1783910614
   color: '#63A1AF'
   defunct: true
 
@@ -146,7 +146,7 @@
     A mid power level Cube aimed at being accessible and full of bad-ass
     bitches.
   link: https://cubecobra.com/cube/overview/1p4o7
-  imageURL: https://assets.cubecobra.com/cardimages/5a3df85a-21c8-45fc-a7fc-f9fed1e735f0/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/5a3df85a-21c8-45fc-a7fc-f9fed1e735f0/art_crop.webp?v=1783934773
   color: '#096D65'
 
 - name: Broadband Waterpark
@@ -155,7 +155,7 @@
   description: |
     Broadband waterpark is splashy and has a wide power band. have fun!
   link: https://cubecobra.com/cube/overview/bindercube
-  imageURL: https://assets.cubecobra.com/cardimages/d25b13a4-6282-4426-8b01-9550f7d52d16/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/d25b13a4-6282-4426-8b01-9550f7d52d16/art_crop.webp?v=1783938180
   color: '#606A6A'
 
 - name: Vintage Cube (No p9)
@@ -163,7 +163,7 @@
   category: rare-cube
   description: Classic vintage cube in the MTGO style, but without the power 9.
   link: https://cubecobra.com/cube/overview/12o6
-  imageURL: https://assets.cubecobra.com/cardimages/220d3a38-10f8-4d4a-84b8-f17b10a2cd6c/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/220d3a38-10f8-4d4a-84b8-f17b10a2cd6c/art_crop.webp?v=1783944382
   color: '#E8D36A'
 
 - name: Rally The Peasants
@@ -171,7 +171,7 @@
   category: rare-cube
   description: Peasant cube with the addition of rare lands.
   link: https://cubecobra.com/cube/overview/RallyThePeasants
-  imageURL: https://assets.cubecobra.com/cardimages/8d33e2f5-c2f5-4e69-924f-c8c9ed1ae1a7/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/8d33e2f5-c2f5-4e69-924f-c8c9ed1ae1a7/art_crop.webp?v=1783936795
   color: '#3D3F54'
 
 - name: Reduce, Reuse, Recycle
@@ -181,7 +181,7 @@
     that examines how we get value from the things we throw away.
   category: rare-cube
   link: https://cubecobra.com/cube/overview/ldri
-  imageURL: https://assets.cubecobra.com/cardimages/ae984b86-ac6d-45e2-9c8d-0b7ac50021a1/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/ae984b86-ac6d-45e2-9c8d-0b7ac50021a1/art_crop.webp?v=1783946613
   imagePosition: left
   color: '#4468A8'
 
@@ -192,7 +192,7 @@
     A cube stripped down to only blue and black cards full of classic Dimir
     Themes.
   link: https://cubecobra.com/cube/overview/dimir
-  imageURL: https://assets.cubecobra.com/cardimages/9a9a1df5-a4e8-49a4-aebe-ca93894ccfcf/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/9a9a1df5-a4e8-49a4-aebe-ca93894ccfcf/art_crop.webp?v=1783943598
   color: '#3B3A8F'
 
 - name: Kitchen Table Cube
@@ -202,7 +202,7 @@
     A somewhat-polished draft experience that still evokes the feeling of
     building decks by spreading out your box of cards on the kitchen table.
   link: https://cubecobra.com/cube/overview/kitchen-table-cube
-  imageURL: https://assets.cubecobra.com/cardimages/34044cf5-79ed-479c-abdc-3718ec193dd3/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/34044cf5-79ed-479c-abdc-3718ec193dd3/art_crop.webp?v=1783940319
   color: '#AB824F'
   defunct: true
 
@@ -213,7 +213,7 @@
     A "remastered" Kamigawa experience mixing cards from every visit to the plan
     with rebalanced themes.
   link: https://cubecobra.com/cube/overview/kamigawa-remastered
-  imageURL: https://assets.cubecobra.com/cardimages/cfcc7dd5-c6ac-4e66-b197-c010dcfdb397/art_crop_back.webp
+  imageURL: https://assets.cubecobra.com/cardimages/cfcc7dd5-c6ac-4e66-b197-c010dcfdb397/art_crop_back.webp?v=1783923786
   color: '#C29F3F'
   defunct: true
 
@@ -222,7 +222,7 @@
   category: other
   description: A set of 5 mono-color decks.
   link: https://cubecobra.com/cube/overview/mono-color-beginner-decks
-  imageURL: https://assets.cubecobra.com/cardimages/b1d0beb4-c3dd-4bb1-b49b-a48b2d4ad38d/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/b1d0beb4-c3dd-4bb1-b49b-a48b2d4ad38d/art_crop.webp?v=1783945600
   color: '#5F312B'
 
 - name: Battle Box
@@ -230,7 +230,7 @@
   category: other
   description: Players draw from a shared deck and have free lands.
   link: https://cubecobra.com/cube/overview/60f5fab79e954b050e0ae497
-  imageURL: https://assets.cubecobra.com/cardimages/31a500e6-01f5-4a3a-8839-68b9b515e919/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/31a500e6-01f5-4a3a-8839-68b9b515e919/art_crop.webp?v=1783930738
   color: '#C1BFD2'
 
 - name: Jeskai Control Battle Box
@@ -238,7 +238,7 @@
   category: other
   description: A color restricted Battle Box replicating an iconic mirror match.
   link: https://cubecobra.com/cube/overview/jeskai-control-bb
-  imageURL: https://assets.cubecobra.com/cardimages/e2915763-2b63-4408-b014-49d52e3d65f6/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/e2915763-2b63-4408-b014-49d52e3d65f6/art_crop.webp?v=1783942036
   color: '#77BBD2'
 
 - name: Ryan Saxe's Classic Cube
@@ -248,7 +248,7 @@
     Saxe.
   category: rare-cube
   link: https://cubecobra.com/cube/overview/5e4f
-  imageURL: https://assets.cubecobra.com/cardimages/eb28b35c-28a5-4042-b21d-6d43658a16eb/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/eb28b35c-28a5-4042-b21d-6d43658a16eb/art_crop.webp?v=1783934519
   color: '#5A7F25'
   defunct: true
 
@@ -256,7 +256,7 @@
   owner: Patrick
   category: rare-cube
   link: https://cubecobra.com/cube/overview/tupelohoney
-  imageURL: https://assets.cubecobra.com/cardimages/26e090d4-e7fe-403c-9aca-05c1b45ed238/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/26e090d4-e7fe-403c-9aca-05c1b45ed238/art_crop.webp?v=1783948381
   color: '#C9644A'
   description: All spells cost 2 mana or less.
 
@@ -267,7 +267,7 @@
     A cube that leans in significantly into graveyard synergies, is slightly
     powered down, and contains only a handful of artifacts.
   link: https://cubecobra.com/cube/list/compost
-  imageURL: https://assets.cubecobra.com/cardimages/13c5a1ce-932a-4b3d-8b86-ed920e646afc/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/13c5a1ce-932a-4b3d-8b86-ed920e646afc/art_crop.webp?v=1783939529
   color: '#7C9432'
   defunct: true
 
@@ -278,7 +278,7 @@
     Designed to be played with 2 or 4 players. High powered, very synergistic,
     and full of  infinite combos.
   link: https://cubecobra.com/cube/overview/arto
-  imageURL: https://assets.cubecobra.com/cardimages/c32b5b2e-dabf-4672-b476-4873781f636e/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/c32b5b2e-dabf-4672-b476-4873781f636e/art_crop.webp?v=1783926848
   color: '#D9322C'
   defunct: true
 
@@ -290,7 +290,7 @@
     from draft's past. Designed by May a.k.a. Myagic. Available in the NLB game
     library!
   link: https://cubecobra.com/cube/overview/7e7e1cec-b9de-424d-a95c-db2f418dc649
-  imageURL: https://assets.cubecobra.com/cardimages/caa57b63-bb11-45e8-8795-de92ca61f4f1/art_crop_back.webp
+  imageURL: https://assets.cubecobra.com/cardimages/caa57b63-bb11-45e8-8795-de92ca61f4f1/art_crop_back.webp?v=1783925645
   color: '#4073A5'
 
 - name: Out of the Dead Land
@@ -301,7 +301,7 @@
     conceptual limit and embrace the spiritual nature of the journey into the
     wasteland.
   link: https://cubecobra.com/cube/overview/Deadland2
-  imageURL: https://assets.cubecobra.com/cardimages/c9dbfc7c-164d-47b8-8f05-987864fca89b/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/c9dbfc7c-164d-47b8-8f05-987864fca89b/art_crop.webp?v=1783947093
   color: '#6C7B86'
   defunct: true
 
@@ -312,7 +312,7 @@
     All creatures have power or toughness 2 or less in this synergy forward,
     long game environment.
   link: https://cubecobra.com/cube/overview/1bcan
-  imageURL: https://assets.cubecobra.com/cardimages/bb9ad57f-cca2-4717-a951-cbe3c7782efe/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/bb9ad57f-cca2-4717-a951-cbe3c7782efe/art_crop.webp?v=1783937362
   imagePosition: 35%
   color: '#B0422B'
   defunct: true
@@ -323,7 +323,7 @@
   description:
     The core gameplay of magic is just already great, lets celebrate the basics.
   link: https://cubecobra.com/cube/overview/honhonhon
-  imageURL: https://assets.cubecobra.com/cardimages/409f9b88-f03e-40b6-9883-68c14c37c0de/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/409f9b88-f03e-40b6-9883-68c14c37c0de/art_crop.webp?v=1783943001
   color: '#B0422B'
 
 - name: The Starter Cube
@@ -331,7 +331,7 @@
   category: cube
   description: Budget Cube designed by Solely Singleton.
   link: https://www.cubecobra.com/cube/overview/thestartercube
-  imageURL: https://assets.cubecobra.com/cardimages/919cd266-b796-4a1c-937f-76b565c82495/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/919cd266-b796-4a1c-937f-76b565c82495/art_crop.webp?v=1783933081
   color: '#7B896B'
   defunct: true
 
@@ -342,7 +342,7 @@
     Mid power cube (compared to a powered one and a peasant one) focused on
     interaction, mildly flexible archetypes, and play decisions.
   link: https://cubecobra.com/cube/overview/42d61463-7431-4b0d-a315-87b6496abc91
-  imageURL: https://assets.cubecobra.com/cardimages/3941e799-a254-423e-90bb-091dbe56ca6a/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/3941e799-a254-423e-90bb-091dbe56ca6a/art_crop.webp?v=1783946619
   color: '#E8D36A'
   defunct: true
 
@@ -354,7 +354,7 @@
     playable and powerful. The cube does stay away from certain old school
     tropes though.
   link: https://cubecobra.com/cube/overview/oldestschool
-  imageURL: https://assets.cubecobra.com/cardimages/a594299e-fc3a-4d46-bd58-1a9cf7ddbdd7/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/a594299e-fc3a-4d46-bd58-1a9cf7ddbdd7/art_crop.webp?v=1783948612
   imagePosition: 30%
   color: '#50793C'
 
@@ -365,7 +365,7 @@
     A cube in development with two cards from every* set, plus a land from each
     expansion.
   link: https://cubecobra.com/cube/overview/TheArk
-  imageURL: https://assets.cubecobra.com/cardimages/9598b346-a47d-4c4c-9571-156824e86b9c/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/9598b346-a47d-4c4c-9571-156824e86b9c/art_crop.webp?v=1783948377
   color: '#4B7DAA'
   defunct: true
 
@@ -374,7 +374,7 @@
   category: cube
   description: A high fantasy themed cube full of knights and dragons.
   link: https://cubecobra.com/cube/overview/Campaign
-  imageURL: https://assets.cubecobra.com/cardimages/1183d4d7-094b-4024-ab1d-23c458cb7e71/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/1183d4d7-094b-4024-ab1d-23c458cb7e71/art_crop.webp?v=1783909715
   imagePosition: 15%
   color: '#DB4529'
 
@@ -383,7 +383,7 @@
   category: cube
   description: 👈 look at that little freak
   link: https://cubecobra.com/cube/overview/itjusttakessometime
-  imageURL: https://assets.cubecobra.com/cardimages/ca6f13a2-9243-4ce9-9f71-bed74355b781/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/ca6f13a2-9243-4ce9-9f71-bed74355b781/art_crop.webp?v=1783942863
   imagePosition: 65%
   color: '#4C6045'
 
@@ -394,7 +394,7 @@
     Old border dessert cube exploring the tension between multi color and high
     devotion cards and old school nonsense.
   link: https://cubecobra.com/cube/about/ZoSo?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/e46d0c10-ec09-48ba-9e93-1392dca8111a/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/e46d0c10-ec09-48ba-9e93-1392dca8111a/art_crop.webp?v=1783948384
   color: '#C85938'
 
 - name: Standard Peasant Cube
@@ -404,7 +404,7 @@
     Peasant standard cube including only common and uncommon cards from standard
     legal sets. Originally designed "Zac the Crafter".
   link: http://cubecobra.com/cube/overview/078ff41e-593c-4aed-809e-4f8efdf63cf8
-  imageURL: https://assets.cubecobra.com/cardimages/dad34ae5-56b4-4394-be02-e043dc1cc23d/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/dad34ae5-56b4-4394-be02-e043dc1cc23d/art_crop.webp?v=1783917023
   imagePosition: 40%
   color: '#C1405D'
   defunct: true
@@ -417,7 +417,7 @@
     sucks at drafting his own cube. Sundial of the infinite is one of my
     favorite cards and I never made it work in modern.
   link: http://cubecobra.com/cube/overview/synergyfunhouse
-  imageURL: https://assets.cubecobra.com/cardimages/c973bce5-77d7-43f7-a559-25acb80d876a/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/c973bce5-77d7-43f7-a559-25acb80d876a/art_crop.webp?v=1783920416
   color: '#C1405D'
   defunct: true
 
@@ -428,7 +428,7 @@
     Redraft a classic limited format. The draft includes collated packs with
     some modifications to improve the experience.
   link: https://cubecobra.com/cube/overview/nofetchnonexus
-  imageURL: https://assets.cubecobra.com/cardimages/25f0f6a2-b392-45e6-97c4-4f00016144d3/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/25f0f6a2-b392-45e6-97c4-4f00016144d3/art_crop.webp?v=1783939091
   imagePosition: 80%
   color: '#AC7A4E'
   defunct: true
@@ -440,7 +440,7 @@
     Magic with no counters, tokens, double faced cards or shuffling. Designed by
     @TheOinkinator.
   link: https://cubecobra.com/cube/overview/protectionfromwordy
-  imageURL: https://assets.cubecobra.com/cardimages/8ed908d6-6d06-4ccb-9577-37ef2d01c1a5/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/8ed908d6-6d06-4ccb-9577-37ef2d01c1a5/art_crop.webp?v=1783947484
   color: '#62B84C'
   defunct: true
 
@@ -451,7 +451,7 @@
     A clone of the MTGO Vintage Cube with some small changes. Printed on playing
     cards.
   link: https://cubecobra.com/cube/overview/wizardpoker
-  imageURL: https://assets.cubecobra.com/cardimages/1016a750-2a18-4443-a600-957eb4026d3a/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/1016a750-2a18-4443-a600-957eb4026d3a/art_crop.webp?v=1783911835
   color: '#ED8B44'
   defunct: true
 
@@ -460,7 +460,7 @@
   category: rare-cube
   description: Set cube to replicate Unstable retail draft with a little extra!
   link: https://cubecobra.com/cube/overview/unstableplus
-  imageURL: https://assets.cubecobra.com/cardimages/007ce039-def1-4039-a0a0-ba72e8872dc5/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/007ce039-def1-4039-a0a0-ba72e8872dc5/art_crop.webp?v=1783943101
   color: '#B2B07A'
   defunct: true
 
@@ -471,7 +471,7 @@
     A harsh environment where colored mana, something you typically take for
     granted, is a scarce resource. Designed by @TheOinkinator.
   link: https://cubecobra.com/cube/overview/taker
-  imageURL: https://assets.cubecobra.com/cardimages/265d3d67-37de-4461-86d0-0f398b5e4169/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/265d3d67-37de-4461-86d0-0f398b5e4169/art_crop.webp?v=1783937938
   color: '#828282'
   defunct: true
 
@@ -482,7 +482,7 @@
     "Let's all come together and enjoy the best mechanic ever: Bargain from
     Wilds of Eldraine."
   link: https://cubecobra.com/cube/about/betweentwodunes?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/95a96eb1-f87c-4b1d-82c7-f239bcbc62b8/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/95a96eb1-f87c-4b1d-82c7-f239bcbc62b8/art_crop.webp?v=1783933117
   color: '#AB5596'
   defunct: true
 
@@ -492,7 +492,7 @@
   description:
     Lord of the Rings set Cube with added fixing and some light curation.
   link: https://cubecobra.com/cube/overview/004ff185-8e29-47cb-9668-a0dddeb97f96
-  imageURL: https://assets.cubecobra.com/cardimages/4218b57c-111d-478c-af38-fd6f971bd2d0/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/4218b57c-111d-478c-af38-fd6f971bd2d0/art_crop.webp?v=1783914043
   color: '#BD6338'
 
 - name: Sram's Cabin Cube
@@ -502,7 +502,7 @@
     An interactive, synergy driven environment based around Sram's key
     principal; vehicles, Equipment, and Auras.
   link: https://cubecobra.com/cube/list/fa4c6d1f-ea49-4dfd-b249-c6e97cf65cf5
-  imageURL: https://assets.cubecobra.com/cardimages/3e565e38-43d5-482e-a911-ce525dfee74f/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/3e565e38-43d5-482e-a911-ce525dfee74f/art_crop.webp?v=1783927298
   color: '#763726'
 
 - name: Soups On!
@@ -510,7 +510,7 @@
   category: cube
   description: null
   link: https://cubecobra.com/cube/list/Soup
-  imageURL: https://assets.cubecobra.com/cardimages/3d946df5-f206-4241-bb55-97db67dc793c/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/3d946df5-f206-4241-bb55-97db67dc793c/art_crop.webp?v=1783942985
   color: '#763726'
 
 - name: Unnamed Power Cube
@@ -519,7 +519,7 @@
   description:
     Full-powered vintage cube. Influenced by the MODO Vintage Cube and others.
   link: https://cubecobra.com/cube/overview/c1567f9b-e0b7-49da-9528-97f416666006
-  imageURL: https://assets.cubecobra.com/cardimages/b0faa7f2-b547-42c4-a810-839da50dadfe/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/b0faa7f2-b547-42c4-a810-839da50dadfe/art_crop.webp?v=1783948669
   imagePosition: 65%
   color: '#448E3A'
   defunct: true
@@ -529,7 +529,7 @@
   category: cube
   description: Here we do bad things, powerfully.
   link: https://cubecobra.com/cube/overview/monodece
-  imageURL: https://assets.cubecobra.com/cardimages/fde1c8b5-1e01-4920-8d02-bf80d5b238c5/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/fde1c8b5-1e01-4920-8d02-bf80d5b238c5/art_crop.webp?v=1783947488
   imagePosition: left
   color: '#7C94B6'
 
@@ -540,7 +540,7 @@
     Some days you just want to head to the Terrain Park so you can hang around
     and try something funky.
   link: https://cubecobra.com/cube/about/TerrainPark?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/0254a437-5240-40ca-bf7b-d30b95942bf5/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/0254a437-5240-40ca-bf7b-d30b95942bf5/art_crop.webp?v=1783943341
   color: '#3B94B6'
 
 - name: Jank Rare
@@ -550,7 +550,7 @@
     Budget, multicolor forward jank. Most cards are rares or mythics under a
     dollar.
   link: https://www.cubecobra.com/cube/overview/jankrare
-  imageURL: https://assets.cubecobra.com/cardimages/8d171b46-69e7-4e39-b3b2-97ed022cd933/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/8d171b46-69e7-4e39-b3b2-97ed022cd933/art_crop.webp?v=1783939526
   imagePosition: right
   color: '#863974'
 
@@ -561,7 +561,7 @@
     A vintage legality, pauper cube designed to be approachable to new players
     and interesting to seasoned veterans.
   link: https://cubecobra.com/cube/overview/62b5653883be610fb3f9f5cc
-  imageURL: https://assets.cubecobra.com/cardimages/c0c8057f-b45b-4f67-90cd-c808b5e9cbfa/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/c0c8057f-b45b-4f67-90cd-c808b5e9cbfa/art_crop.webp?v=1783937899
   color: '#71A055'
 
 - name: EDH Grixis Chaos
@@ -569,7 +569,7 @@
   category: cube
   description: 3 color, multiplayer commander Cube showcasing Grixis themes.
   link: https://cubecobra.com/cube/overview/GrixChaos
-  imageURL: https://assets.cubecobra.com/cardimages/087c3a0d-c710-4451-989e-596b55352184/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/087c3a0d-c710-4451-989e-596b55352184/art_crop.webp?v=1783923535
   color: '#4F97AB'
   defunct: true
 
@@ -578,7 +578,7 @@
   category: rare-cube
   description: A Classic, powerful pauper cube with fast fixing lands.
   link: https://cubecobra.com/cube/overview/de033bbd-7184-4212-b1da-0f6277283b81
-  imageURL: https://assets.cubecobra.com/cardimages/3d946df5-f206-4241-bb55-97db67dc793c/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/3d946df5-f206-4241-bb55-97db67dc793c/art_crop.webp?v=1783942985
   color: '#D1AC5D'
 
 - name: The Red Terror
@@ -586,7 +586,7 @@
   category: cube
   description: WUBRG Ice-cream with extra Raspberry Swirl.
   link: https://cubecobra.com/cube/overview/42e16b6b-3c37-484d-a50c-cf21087d97fd
-  imageURL: https://assets.cubecobra.com/cardimages/ab0ba385-1f68-4add-a5e6-9df53d84b66f/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/ab0ba385-1f68-4add-a5e6-9df53d84b66f/art_crop.webp?v=1783920885
   color: '#CE403B'
 
 - name: Resplendent
@@ -596,7 +596,7 @@
     Draft. Shuffle. Play. A desert cube where players must play every card they
     draft.
   link: https://cubecobra.com/cube/about/resplendent?view=primer&s2=Color+Identity+Full&s3=Mana+Value
-  imageURL: https://assets.cubecobra.com/cardimages/df93ab68-3560-4482-9b86-1c8aa7ec2be6/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/df93ab68-3560-4482-9b86-1c8aa7ec2be6/art_crop.webp?v=1783917462
   color: '#C06F27'
 
 - name: Ice Cube
@@ -604,7 +604,7 @@
   category: rare-cube
   description: Replicates the play of casual Magic around the Stronghold era.
   link: https://cubecobra.com/cube/overview/w3tr
-  imageURL: https://assets.cubecobra.com/cardimages/81b87a58-b20c-4f38-afa3-59d398195740/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/81b87a58-b20c-4f38-afa3-59d398195740/art_crop.webp?v=1783947527
   imagePosition: 35%
   color: '#617BAC'
 
@@ -614,7 +614,7 @@
   description:
     This is the fan-made "Spiral Chaos" cube built using AI-generated cards!
   link: https://cubecobra.com/cube/overview/2kweb
-  imageURL: https://assets.cubecobra.com/cardimages/92274971-7c4a-4326-b0fe-75e2d124f718/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/92274971-7c4a-4326-b0fe-75e2d124f718/art_crop.webp?v=1783948669
   color: '#C55845'
 
 - name: Strategic Inevitability Cube
@@ -624,7 +624,7 @@
     A combo-heavy cube that focuses on having interlocking plans for what to do
     after you both "go off" if the game still doesn't end.
   link: https://cubecobra.com/cube/overview/a16b2d9a-4dc0-4bff-b83d-af9c2a034ac3
-  imageURL: https://assets.cubecobra.com/cardimages/59418766-5567-4ec4-af1f-1cb2db2958d0/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/59418766-5567-4ec4-af1f-1cb2db2958d0/art_crop.webp?v=1783944297
   imagePosition: 70%
   color: '#D1762D'
 
@@ -635,7 +635,7 @@
     A cube featuring all of the best black, white, and black white cards! No
     other colors included. I guess you could call this a gray area!
   link: https://cubecobra.com/cube/overview/2ymq9
-  imageURL: https://assets.cubecobra.com/cardimages/5e07f522-df4d-4090-b53a-1934bd8542fb/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/5e07f522-df4d-4090-b53a-1934bd8542fb/art_crop.webp?v=1783935887
   color: '#D7742D'
 
 - name: Nooria's Cube
@@ -646,7 +646,7 @@
     undersupported archetypes that might be traps or might work. Everything from
     Doomsday + Oracle to Multani Yavimaya's Avatar + Ayala's influence.
   link: https://cubecobra.com/cube/overview/ff0
-  imageURL: https://assets.cubecobra.com/cardimages/f802ee1b-14d4-4ef3-84be-d9d959ec42d3/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/f802ee1b-14d4-4ef3-84be-d9d959ec42d3/art_crop.webp?v=1783944223
   imagePosition: 30%
   color: '#5D2E5D'
 
@@ -657,7 +657,7 @@
     A focusing on the most iconic cards and strategies that are concentrated in
     black.
   link: https://cubecobra.com/cube/about/notmonoblack?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/0a5df970-c6ba-4824-b8ba-67244aec2b82/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/0a5df970-c6ba-4824-b8ba-67244aec2b82/art_crop.webp?v=1783945124
   imagePosition: 30%
   color: '#552741'
 
@@ -666,7 +666,7 @@
   category: rare-cube
   description: Completely foiled out peasant cube.
   link: https://cubecobra.com/cube/overview/OopsAllFoils
-  imageURL: https://assets.cubecobra.com/cardimages/820390d7-fabb-4556-8d30-99f0a58b2da5/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/820390d7-fabb-4556-8d30-99f0a58b2da5/art_crop.webp?v=1783923778
   color: '#98B2D2'
 
 - name: Jolly Cooperation
@@ -676,7 +676,7 @@
     Two headed giant cube. 8 players draft in four teams of two, making picks
     together and building two decks from a shared pool.
   link: https://cubecobra.com/cube/overview/JollyCoop
-  imageURL: https://assets.cubecobra.com/cardimages/de4f53fc-69d7-49fb-885b-4cc02bf5facc/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/de4f53fc-69d7-49fb-885b-4cc02bf5facc/art_crop.webp?v=1783946954
   color: '#825269'
 
 - name: Everything Everywhere
@@ -686,7 +686,7 @@
     Play powerful magic without color restrictions from a constantly evolving
     card pool. All cards can be played face down as a rainbow land.
   link: https://cubecobra.com/cube/overview/Everything
-  imageURL: https://assets.cubecobra.com/cardimages/6b76b7a4-f398-4bb4-833e-97ec0d4e581a/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/6b76b7a4-f398-4bb4-833e-97ec0d4e581a/art_crop.webp?v=1783909262
   color: '#A4BABB'
 
 - name: Super Magic Fun Times
@@ -696,7 +696,7 @@
     High Power with High Interaction. More Gold Cards, Less Planeswalkers. More
     Mana Fixing, Less Mana Ramp.
   link: https://cubecobra.com/cube/overview/smft
-  imageURL: https://assets.cubecobra.com/cardimages/b9f71c3b-0840-475f-9c17-fdacbc7f3213/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/b9f71c3b-0840-475f-9c17-fdacbc7f3213/art_crop.webp?v=1783904400
   imagePosition: 20%
   color: '#8AC693'
 
@@ -707,7 +707,7 @@
     Synergistic environment with only cards worth less than 50 cents and splashy
     rares.
   link: https://cubecobra.com/cube/overview/50Cent
-  imageURL: https://assets.cubecobra.com/cardimages/076b4810-8e92-4d8f-be82-fc799ec47ee3/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/076b4810-8e92-4d8f-be82-fc799ec47ee3/art_crop.webp?v=1783910341
   color: '#E8BF1D'
 
 - name: Metabolic Machine
@@ -717,7 +717,7 @@
     'Welcome to the Nutritious Cube—my personal take on a Magic: The Gathering
     cube, themed around the aspects of nutrition.'
   link: https://cubecobra.com/cube/about/Metabolic?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/4224747e-1dbc-4a29-b5da-5916d8ca2768/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/4224747e-1dbc-4a29-b5da-5916d8ca2768/art_crop.webp?v=1783915038
   color: '#3F967E'
 
 - name: Island of Misfit Toys
@@ -738,7 +738,7 @@
     Everyone starts with a Pillar of Paruns in play. Then we go on an
     adventure:)
   link: https://cubecobra.com/cube/about/wildthings?view=primer&s1=Color+Category+Full
-  imageURL: https://assets.cubecobra.com/cardimages/59fb9591-399a-4196-a52d-f2954d287a10/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/59fb9591-399a-4196-a52d-f2954d287a10/art_crop.webp?v=1783947052
   color: '#638542'
 
 - name: Recent Relics
@@ -748,7 +748,7 @@
     A celebration of sets Amonkhet to Guilds of Ravnica, featuring the core
     limited themes of the time.
   link: https://cubecobra.com/cube/about/Relics?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/306ebfe1-428d-4f38-950e-b72a44262c25/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/306ebfe1-428d-4f38-950e-b72a44262c25/art_crop.webp?v=1783935050
   color: '#638542'
 
 - name: Number Crunchers
@@ -758,7 +758,7 @@
     This is a cube of numbers, numbers, and numbers some more. Every single card
     in the cube cares in some way about numbers!
   link: https://cubecobra.com/cube/overview/numbercrunchers
-  imageURL: https://assets.cubecobra.com/cardimages/19d31d5c-6d4d-4bd8-b69c-b44c5b7f089f/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/19d31d5c-6d4d-4bd8-b69c-b44c5b7f089f/art_crop.webp?v=1783935400
   color: '#7F2F3C'
 
 - name: Protean
@@ -768,7 +768,7 @@
     Whenever a player casts a spell each nonland permanent they control becomes
     it's colors until their next turn.
   link: https://cubecobra.com/cube/about/protean?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/bf6e59be-f959-4f4a-8c2d-b7c441e88135/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/bf6e59be-f959-4f4a-8c2d-b7c441e88135/art_crop.webp?v=1783912844
   color: '#11B1E4'
 
 - name: The Cube of Theseus
@@ -778,9 +778,18 @@
     At the end of every draft, the top two players may each give me up to two
     cards that I must add to the cube.
   link: https://cubecobra.com/cube/about/theseuscube?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/3af0b9ce-0a9c-4619-95c1-bbbfffa7fcec/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/3af0b9ce-0a9c-4619-95c1-bbbfffa7fcec/art_crop.webp?v=1783947859
   imagePosition: left
   color: '#444647'
+
+- name: Don't Freeze
+  owner: Daerrik
+  category: cube
+  description: A harsh snow themed desert cube with limited access to lands.
+  link: https://cubecobra.com/cube/about/dont-freeze?view=primer
+  imageURL: https://assets.cubecobra.com/cardimages/013bed2b-25db-4dfc-9283-e80c9ac6c841/art_crop.webp?v=1783920135
+  imagePosition: 30%
+  color: '#6687A7'
 
 - name: 'The Menagerie: Critters and Creepers'
   owner: Celaena
@@ -789,7 +798,7 @@
     Critters face off versus the creeps! And also big things... Will the might
     of the meek prevail?
   link: https://cubecobra.com/cube/overview/44c38caf-9209-4ca8-84fb-2ea6ca4cba66
-  imageURL: https://assets.cubecobra.com/cardimages/5c974c68-1a9f-457a-8bcb-265d29fee8e4/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/5c974c68-1a9f-457a-8bcb-265d29fee8e4/art_crop.webp?v=1783930984
   imagePosition: 30%
   color: '#925886'
 
@@ -800,7 +809,7 @@
     Inspired by the play patterns of pixie decks in standard and glint hawk
     decks in pauper.
   link: https://cubecobra.com/cube/overview/bouncy
-  imageURL: https://assets.cubecobra.com/cardimages/b1c1d05b-92be-40d7-859f-75293a531a84/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/b1c1d05b-92be-40d7-859f-75293a531a84/art_crop.webp?v=1783944524
   color: '#1A60A7'
 
 - name: '"Pet" Cards'
@@ -809,7 +818,7 @@
   description:
     My collection of pet cards, built around modified Bloomburrow archetypes.
   link: https://cubecobra.com/cube/overview/a3fbec6d-3565-47de-ad86-c2a3bf804019
-  imageURL: https://assets.cubecobra.com/cardimages/032ee0fd-9eb3-4d81-9972-9e7f4c4d64e4/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/032ee0fd-9eb3-4d81-9972-9e7f4c4d64e4/art_crop.webp?v=1783947848
   color: '#8DB0C9'
 
 - name: Mystery Booster 2002
@@ -817,7 +826,7 @@
   category: rare-cube
   description: They should print more prison pieces.
   link: https://cubecobra.com/cube/overview/mysterybooster2002
-  imageURL: https://assets.cubecobra.com/cardimages/ee9eb598-d2ef-4b3d-8038-bc33dc5e123e/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/ee9eb598-d2ef-4b3d-8038-bc33dc5e123e/art_crop.webp?v=1783948530
   color: '#3388B5'
 
 - name: The Post-Anthropocene
@@ -827,7 +836,7 @@
     Low-power graveyard focused Cube  including no cards with the creature type
     human, and, where possible, no cards depicting humans.
   link: https://cubecobra.com/cube/about/postanthro?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/d9327905-a254-4885-8310-69fc153ec52f/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/d9327905-a254-4885-8310-69fc153ec52f/art_crop.webp?v=1783940326
   imagePosition: 40%
   color: '#727422'
 
@@ -839,7 +848,7 @@
     by other Tarkiri cards, and puts them together into one big draft
     environment
   link: https://cubecobra.com/cube/about/TheTarkube?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/02bc2415-b1d1-467a-9578-3948dda166cf/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/02bc2415-b1d1-467a-9578-3948dda166cf/art_crop.webp?v=1783939056
   color: '#8A2E20'
 
 - name: 'Kamigawa: Neon Dynasty Remastered Cube'
@@ -850,7 +859,7 @@
     between enchantments and artifacts. Kamigawa: Neon Dynasty like you never
     played before'
   link: https://cubecobra.com/cube/about/c0f5d926-6545-46ac-9b64-d59f3761d474?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/f66aaba3-4a28-4fcf-926a-34bbbf0dbeb4/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/f66aaba3-4a28-4fcf-926a-34bbbf0dbeb4/art_crop.webp?v=1783923790
   color: '#17181A'
 
 - name: Seventeen Samurai (A Companion Cube)
@@ -861,7 +870,7 @@
     modifications—7 new companions and 0 cost to place in your hand—Seventeen
     Samurai is a low skill floor, high skill ceiling draft environment.
   link: https://cubecobra.com/cube/about/089b959d-b679-4dd8-a816-ab03dc553111?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/097ff232-477b-4b50-a8ea-4391b4ae9efe/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/097ff232-477b-4b50-a8ea-4391b4ae9efe/art_crop.webp?v=1783916788
   imagePosition: 70%
   color: '#6D3B92'
 
@@ -870,7 +879,7 @@
   category: cube
   description: null
   link: https://www.cubecobra.com/cube/about/35eb9022-21ed-4329-9719-1b53301ff543?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/3d946df5-f206-4241-bb55-97db67dc793c/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/3d946df5-f206-4241-bb55-97db67dc793c/art_crop.webp?v=1783942985
   color: '#868CE4'
   defunct: true
 
@@ -879,7 +888,7 @@
   category: cube
   description: Flexible spells and the cards that love them.
   link: https://cubecobra.com/cube/list/decisions-decisions
-  imageURL: https://assets.cubecobra.com/cardimages/c8eb8d39-9eb8-4592-ab74-54cdc2460e62/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/c8eb8d39-9eb8-4592-ab74-54cdc2460e62/art_crop.webp?v=1783936523
   color: '#437EBC'
 
 - name: Shaved Ice
@@ -889,7 +898,7 @@
     A semi-desert cube that's mostly white, with other colors splashed on
     top.  Get it?
   link: https://cubecobra.com/cube/about/shaved-ice?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/5b364f40-c3c0-4e3a-8556-73f6fcc19eec/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/5b364f40-c3c0-4e3a-8556-73f6fcc19eec/art_crop.webp?v=1783921257
   imagePosition: 30%
   color: '#D5B561'
 
@@ -899,7 +908,7 @@
   description:
     What happens when the only mana fixing is an abundance of Ash Barrens?
   link: https://cubecobra.com/cube/about/ash-barrens
-  imageURL: https://assets.cubecobra.com/cardimages/9d7ac112-bb20-4ea4-b797-5d21f6b7c121/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/9d7ac112-bb20-4ea4-b797-5d21f6b7c121/art_crop.webp?v=1783937080
   color: '#776E6D'
 
 - name: The Library of Babel
@@ -909,7 +918,7 @@
     A mostly peasant cubes with lots of synergistic build-arounds and
     interaction.
   link: https://cubecobra.com/cube/about/lob?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/502d77d6-c5c9-4def-80cb-7905fbbdefcb/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/502d77d6-c5c9-4def-80cb-7905fbbdefcb/art_crop.webp?v=1783948533
   color: '#713A2F'
 
 - name: Kerosene
@@ -919,7 +928,7 @@
     Good 'ole midrange. Baneslayers are more fun than Mulldrifters, so let's
     play with Baneslayers.
   link: https://cubecobra.com/cube/about/d0074a13-dd6c-4c05-a401-6165f178049a?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/3c17e350-44f7-4413-ad24-7c5d6616effd/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/3c17e350-44f7-4413-ad24-7c5d6616effd/art_crop.webp?v=1783939092
   imagePosition: 60%
   color: '#404286'
 
@@ -929,7 +938,7 @@
   description:
     Fairly typical legacy cube with some flavorful and experimental inclusions.
   link: https://cubecobra.com/cube/about/zacklegacy?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/d3ca43a4-d194-440f-8099-f1fa103a108d/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/d3ca43a4-d194-440f-8099-f1fa103a108d/art_crop.webp?v=1783911861
   color: '#62412C'
 
 - name: Revelry Cube
@@ -939,7 +948,7 @@
     Celebrating the beauties of nature, community, and revelry with plenty of
     mana fixing and removal.
   link: https://cubecobra.com/cube/about/revelry_cube?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/6f1bc3bb-46da-492a-850c-f1f588ad8d18/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/6f1bc3bb-46da-492a-850c-f1f588ad8d18/art_crop.webp?v=1783913842
   color: '#376FAC'
 
 - name: Modern-Day Peasant Cube
@@ -947,7 +956,7 @@
   category: cube
   description: Peasant cubes feature classic mono and two color archetypes.
   link: https://cubecobra.com/cube/about/2coan?view=primer
-  imageURL: https://assets.cubecobra.com/cardimages/64de7b1f-a03e-4407-91f1-e108a2f26735/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/64de7b1f-a03e-4407-91f1-e108a2f26735/art_crop.webp?v=1783910795
   color: '#3B84C0'
 
 - name: The Common Good
@@ -957,6 +966,6 @@
     A pauper cube aimed at highlighting some of Magic's most iconic commons
     featuring popular play patterns from it's constructed precedent.
   link: https://cubecobra.com/cube/about/bbe03af3-4b68-4423-ba5d-c4d29cfe05e6
-  imageURL: https://assets.cubecobra.com/cardimages/dacdd380-71cf-4832-bd02-3697501325f3/art_crop.webp
+  imageURL: https://assets.cubecobra.com/cardimages/dacdd380-71cf-4832-bd02-3697501325f3/art_crop.webp?v=1783946657
   imagePosition: left
   color: '#DD2C21'
