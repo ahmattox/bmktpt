@@ -497,7 +497,7 @@
 
 - name: Sram's Cabin Cube
   owner: Perry
-  category: cube
+  category: rare-cube
   description:
     An interactive, synergy driven environment based around Sram's key
     principal; vehicles, Equipment, and Auras.
@@ -507,7 +507,7 @@
 
 - name: Soups On!
   owner: Perry
-  category: cube
+  category: rare-cube
   description: null
   link: https://cubecobra.com/cube/list/Soup
   imageURL: https://assets.cubecobra.com/cardimages/3d946df5-f206-4241-bb55-97db67dc793c/art_crop.webp?v=1783942985
@@ -720,6 +720,17 @@
   imageURL: https://assets.cubecobra.com/cardimages/4224747e-1dbc-4a29-b5da-5916d8ca2768/art_crop.webp?v=1783915038
   color: '#3F967E'
 
+- name: Hymn of the Hopeless
+  owner: Michael
+  category: cube
+  description:
+    Thank you, dear acolytes for your trust and belief in joining the first
+    initiation into the Cabal!
+  link: https://cubecobra.com/cube/list/Hymn
+  imageURL: https://assets.cubecobra.com/cardimages/1975ed97-acb8-4bb6-804a-e5da725d876e/art_crop.webp?v=1783942379
+  imagePosition: 30%
+  color: '#202222'
+
 - name: Island of Misfit Toys
   owner: Michael
   category: cube
@@ -749,7 +760,7 @@
     limited themes of the time.
   link: https://cubecobra.com/cube/about/Relics?view=primer
   imageURL: https://assets.cubecobra.com/cardimages/306ebfe1-428d-4f38-950e-b72a44262c25/art_crop.webp?v=1783935050
-  color: '#638542'
+  color: '#E0D7AD'
 
 - name: Number Crunchers
   owner: Daerrik
@@ -932,6 +943,14 @@
   imagePosition: 60%
   color: '#404286'
 
+- name: The Inventor's Fair
+  owner: Ian
+  category: cube
+  description: An ode to durdle-y artifacts and the things you can do with them.
+  link: https://cubecobra.com/cube/list/b0208f3d-398d-4a20-b81f-0f4712818a8c
+  imageURL: https://assets.cubecobra.com/cardimages/06450be5-0634-4aef-bda7-4d4fbb9ec00a/art_crop.webp?v=1783937150
+  color: '#37B3D6'
+
 - name: Legacy+ Unpowered
   owner: Zack
   category: cube
@@ -969,3 +988,21 @@
   imageURL: https://assets.cubecobra.com/cardimages/dacdd380-71cf-4832-bd02-3697501325f3/art_crop.webp?v=1783946657
   imagePosition: left
   color: '#DD2C21'
+
+- name: Discard/Graveyard Cube
+  owner: Ev
+  category: cube
+  description:
+    A graveyard-centric cube with a focus on discarding, showcasing how each
+    color interacts with the graveyard in it's own way.
+  link: https://cubecobra.com/cube/about/Ev-dawgs-graveyard
+  imageURL: https://assets.cubecobra.com/cardimages/d3f7b614-6075-4b7c-acc7-ab63185b570b/art_crop.webp?v=1783947501
+  color: '#526684'
+
+- name: Adventure Time! (Working title)
+  owner: Ev
+  category: cube
+  description: The Lunch Box cube slowly evolving towards adventure aesthetics.
+  link: https://cubecobra.com/cube/about/ford-adventure-time?view=primer
+  imageURL: https://assets.cubecobra.com/cardimages/9e0da1fe-1e92-4372-a4fe-eeb7ed9d1cba/art_crop.webp?v=1783908660
+  color: '#84B3BB'
