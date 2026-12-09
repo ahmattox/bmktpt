@@ -943,6 +943,15 @@
   imagePosition: 60%
   color: '#404286'
 
+- name: Core Memories
+  owner: Ian
+  category: cube
+  description: Relive core sets from days of yore.
+  link: https://cubecobra.com/cube/list/f3fcad31-744c-483f-b5d5-70602b2fd88b
+  imageURL: https://assets.cubecobra.com/cardimages/23ab2cb6-856c-4696-a17b-8f0002bd48ee/art_crop.webp?v=1783944060
+  imagePosition: 20%
+  color: '#6B6CA7'
+
 - name: The Inventor's Fair
   owner: Ian
   category: cube
@@ -999,10 +1008,21 @@
   imageURL: https://assets.cubecobra.com/cardimages/d3f7b614-6075-4b7c-acc7-ab63185b570b/art_crop.webp?v=1783947501
   color: '#526684'
 
-- name: Adventure Time! (Working title)
+- name: Adventure Time!
   owner: Ev
   category: cube
   description: The Lunch Box cube slowly evolving towards adventure aesthetics.
   link: https://cubecobra.com/cube/about/ford-adventure-time?view=primer
   imageURL: https://assets.cubecobra.com/cardimages/9e0da1fe-1e92-4372-a4fe-eeb7ed9d1cba/art_crop.webp?v=1783908660
   color: '#84B3BB'
+
+- name: Straight to Soil
+  owner: Matt
+  category: cube
+  description:
+    Creature spells you cast from your hand have evoke. Their evoke cost is
+    their mana value reduced by {2}.
+  link: https://cubecobra.com/cube/about/evoke-around-and-find-out?view=primer
+  imageURL: https://assets.cubecobra.com/cardimages/b66ca1a0-d638-48df-8474-143228c23382/art_crop.webp?v=1783941209
+  imagePosition: 20%
+  color: '#7B9A43'
