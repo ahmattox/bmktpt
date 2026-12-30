@@ -599,6 +599,16 @@
   imageURL: https://assets.cubecobra.com/cardimages/df93ab68-3560-4482-9b86-1c8aa7ec2be6/art_crop.webp?v=1783917462
   color: '#C06F27'
 
+- name: How To Lose Friends
+  owner: Andrew
+  category: cube
+  description:
+    All players start with a Painter's Servant they may cast from the command
+    zone.
+  link: https://cubecobra.com/cube/about/lostfriends?view=primer
+  imageURL: https://assets.cubecobra.com/cardimages/e6ad93ba-dd05-4a29-ac36-2b9b4474309a/art_crop.webp?v=1783935368
+  color: '#A5673F'
+
 - name: Ice Cube
   owner: Brendan
   category: rare-cube
@@ -1026,3 +1036,11 @@
   imageURL: https://assets.cubecobra.com/cardimages/b66ca1a0-d638-48df-8474-143228c23382/art_crop.webp?v=1783941209
   imagePosition: 20%
   color: '#7B9A43'
+
+- name: The Speakeasy
+  owner: Dave M
+  category: cube
+  description: A graveyard focused, high-power, cube with no tokens or counters.
+  link: https://cubecobra.com/cube/about/speakeasycube?view=primer
+  imageURL: https://assets.cubecobra.com/cardimages/cdaa22df-e071-4b2a-aa42-0334ff7bd662/art_crop.webp?v=1783919948
+  color: '#7FE5BA'
